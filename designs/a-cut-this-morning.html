@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Ideal Turf: turf grown on our Cheshire farm, cut this morning (direction A) (concept)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&family=Azeret+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bone:#F3F1EA; --paper:#FFFFFF; --ink:#13170F; --ash:#5E6457; --hair:#DAD8CF;
+  --mow1:#3F7A2C; --mow2:#4E8F36; --leaf:#C9F04A; --soil:#3A2A1E;
+  --r:14px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bone);color:var(--ink);font:400 17px/1.55 "Familjen Grotesk",system-ui,sans-serif}
+a{color:inherit;overflow-wrap:anywhere}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.mono{font-family:"Azeret Mono",ui-monospace,monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+
+/* header */
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;font-size:22px;letter-spacing:-.02em}
+.logo i{display:block;width:30px;height:30px;border-radius:7px;background:repeating-linear-gradient(90deg,var(--mow1) 0 6px,var(--mow2) 6px 12px)}
+.logo small{display:block;font:500 11px/1 "Azeret Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--ash);margin-top:3px}
+nav{display:flex;gap:26px;font-weight:500}
+nav a{text-decoration:none}
+nav a:hover{text-decoration:underline;text-underline-offset:4px}
+.call{background:var(--ink);color:#fff;text-decoration:none;font-weight:600;padding:10px 16px;border-radius:8px;white-space:nowrap}
+.call:hover{background:#2A3122}
+
+/* hero: the mown field */
+.hero{position:relative;border-radius:var(--r);overflow:hidden;min-height:620px;display:grid;grid-template-columns:1.25fr .9fr;align-items:end;gap:24px;padding:48px 48px 120px;color:#fff;
+  background:
+    linear-gradient(180deg,rgba(10,20,6,.0) 35%,rgba(10,20,6,.55) 100%),
+    repeating-linear-gradient(100deg,var(--mow1) 0 90px,var(--mow2) 90px 180px)}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(120% 70% at 70% 0%,rgba(255,255,240,.28),transparent 60%);pointer-events:none}
+.hero > *{position:relative}
+.hero h1{font-size:clamp(46px,6.4vw,88px);line-height:.94;letter-spacing:-.045em;font-weight:700;margin:0 0 20px;max-width:11ch}
+.hero p{font-size:20px;line-height:1.45;max-width:36ch;margin:0;color:#EEF5E6}
+.hl{background:var(--leaf);color:var(--ink);padding:0 .12em;border-radius:4px}
+
+/* the farm-gate board */
+.board{background:var(--ink);color:#fff;border-radius:12px;padding:22px 22px 18px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.board h2{font-size:15px;margin:0 0 14px;display:flex;justify-content:space-between;gap:10px;color:#C8CFBE}
+.board dl{margin:0;display:grid;grid-template-columns:1fr auto;gap:10px 16px;font-size:17px}
+.board dt{color:#C8CFBE}
+.board dd{margin:0;font-weight:600;text-align:right}
+.board .live{display:inline-flex;align-items:center;gap:7px;color:var(--leaf)}
+.board .live::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--leaf)}
+.board .note{font-size:12px;color:#9AA290;margin:14px 0 0}
+
+/* price for your postcode */
+.quote{background:var(--paper);border:1px solid var(--hair);border-radius:var(--r);margin:-64px 48px 0;position:relative;z-index:2;padding:26px;display:grid;grid-template-columns:1.1fr 1fr 1fr auto;gap:14px;align-items:end;box-shadow:0 24px 50px -36px rgba(0,0,0,.5)}
+.quote h2{grid-column:1/-1;margin:0 0 4px;font-size:24px;letter-spacing:-.02em}
+label{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
+select,input{width:100%;font:inherit;font-size:17px;padding:13px 14px;border:1px solid #BFC0B6;border-radius:10px;background:#fff;color:var(--ink)}
+select:focus,input:focus,button:focus-visible,a:focus-visible{outline:3px solid var(--leaf);outline-offset:2px}
+.btn{font:inherit;font-weight:700;font-size:17px;border:0;border-radius:10px;background:var(--leaf);color:var(--ink);padding:14px 20px;cursor:pointer;white-space:nowrap;text-decoration:none;display:inline-block}
+.btn:hover{background:#B6E12F}
+.total{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;border-top:1px solid var(--hair);padding-top:14px;margin-top:4px}
+.total b{font-size:34px;letter-spacing:-.03em}
+.total span{color:var(--ash);font-size:15px}
+
+section{padding:96px 0 0}
+.kicker{color:var(--ash);margin:0 0 12px}
+h2.big{font-size:clamp(34px,4.6vw,58px);line-height:1;letter-spacing:-.035em;margin:0 0 18px;max-width:16ch;font-weight:700}
+.lede{font-size:20px;color:var(--ash);max-width:56ch;margin:0}
+
+/* why it's different: three facts */
+.facts{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:32px;margin-top:44px}
+.fact{border-top:3px solid var(--ink);padding-top:20px}
+.fact:first-child b{font-size:96px}
+.fact b{display:block;font-size:56px;line-height:1;letter-spacing:-.04em;margin-bottom:12px}
+.fact p{margin:0;color:var(--ash)}
+
+/* products */
+.products{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:40px}
+.prod{border-radius:var(--r);overflow:hidden;background:var(--paper);border:1px solid var(--hair);display:flex;flex-direction:column}
+.swatch{display:block;width:100%;height:200px;object-fit:cover}
+.sw-turf{object-position:50% 62%}
+.sw-soil{object-position:50% 50%}
+.prod .in{padding:24px 26px 26px;display:flex;flex-direction:column;gap:14px;flex:1}
+.prod h3{font-size:28px;letter-spacing:-.02em;margin:0}
+.rows{width:100%;border-collapse:collapse;font-size:16px}
+.rows td{padding:11px 0;border-top:1px solid var(--hair)}
+.rows td:last-child{text-align:right;font-weight:600;white-space:nowrap}
+.rows small{color:var(--ash);display:block;font-size:14px}
+.prod .btn{align-self:flex-start;margin-top:auto}
+
+/* laying service band */
+.lay{margin-top:96px;background:var(--ink);color:#fff;border-radius:var(--r);padding:56px;display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.lay h2{font-size:clamp(32px,4vw,50px);line-height:1;letter-spacing:-.03em;margin:0 0 16px}
+.lay p{color:#D3D9CB;margin:0 0 20px;max-width:44ch}
+.lay ol{list-style:none;margin:0;padding:0;counter-reset:s}
+.lay li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:12px;padding:16px 0;border-top:1px solid #333B2C}
+.lay li::before{content:counter(s,decimal-leading-zero);font:500 13px/1.9 "Azeret Mono",monospace;color:var(--leaf)}
+.lay li b{display:block}
+.lay li span{color:#B9C0AF;font-size:16px}
+
+/* landscapers' words */
+.words{display:grid;grid-template-columns:1.3fr 1fr;gap:16px;margin-top:40px}
+blockquote{margin:0;background:var(--paper);border:1px solid var(--hair);border-radius:var(--r);padding:30px}
+blockquote p{font-size:22px;line-height:1.35;letter-spacing:-.01em;margin:0 0 18px}
+blockquote.lead p{font-size:30px;line-height:1.2;letter-spacing:-.02em}
+cite{font-style:normal;font-weight:600}
+cite span{display:block;font-weight:400;color:var(--ash);font-size:15px}
+.stack{display:grid;gap:16px}
+
+/* centres */
+.centres{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.centre{border-top:3px solid var(--ink);padding-top:18px}
+.centre h3{margin:0 0 8px;font-size:22px}
+.centre p{margin:0 0 6px;color:var(--ash)}
+
+footer{margin-top:110px;border-top:1px solid var(--hair);padding:30px 0 50px;color:var(--ash);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+
+@media (max-width:980px){
+  nav{display:none}
+  .hero{grid-template-columns:1fr;padding:72px 28px 72px;min-height:0}
+  .quote{margin:-28px 12px 0;grid-template-columns:1fr 1fr}
+  .quote .btn{grid-column:1/-1}
+  .facts,.centres{grid-template-columns:1fr}
+  .fact:first-child b{font-size:64px}
+  .products,.words,.lay{grid-template-columns:1fr}
+  .lay{padding:32px 24px;gap:24px}
+}
+@media (max-width:560px){
+  .wrap{padding:0 14px}
+  .logo{font-size:19px}
+  .call{padding:9px 12px;font-size:15px}
+  .hero{padding:48px 20px 56px}
+  .hero p{font-size:18px}
+  .quote{grid-template-columns:1fr;padding:20px;margin:-20px 6px 0}
+  section{padding-top:72px}
+  .fact b{font-size:46px}
+  blockquote.lead p{font-size:24px}
+  blockquote p{font-size:19px}
+}
+@media (prefers-reduced-motion:no-preference){
+  .board .live::before{animation:pulse 2s ease-in-out infinite}
+  @keyframes pulse{50%{opacity:.35}}
+}
+</style>
+</head>
+<body>
+<div style="background:#17201B;color:#fff;font:500 14px/1.4 system-ui,sans-serif;padding:9px 20px;position:relative;display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;z-index:2147483000"><span style="display:inline-flex;align-items:center;gap:8px"><svg style="height:12px;width:auto;color:#fff" viewBox="0 0 487.5 208.5" role="img" aria-label="Pete Owen Design logo"><path fill="currentColor" d="M487.5,10.6h-41.2v15.5c-15.3-10.6-33.9-16.8-53.8-16.8-30.1,0-57,14.1-74.4,36-17.4-21.9-44.3-36-74.4-36s-57,14.1-74.4,36c-17.4-21.9-44.3-36-74.4-36C44.8,9.4,3.8,48,0,96.9h-.3v100.3h41.2v-14.5c15.3,10.6,33.9,16.8,53.8,16.8,30.1,0,57-14.1,74.4-36,17.4,21.9,44.3,36,74.4,36s57-14.1,74.4-36c17.4,21.9,44.3,36,74.4,36,52.4,0,95.1-42.6,95.1-95.1s0-1.3,0-1.9h0V10.6h0ZM94.6,158.2c-29.7,0-53.8-24.2-53.8-53.8s24.2-53.8,53.8-53.8,53.8,24.2,53.8,53.8-24.2,53.8-53.8,53.8ZM243.5,158.2c-29.7,0-53.8-24.2-53.8-53.8s24.2-53.8,53.8-53.8,53.8,24.2,53.8,53.8-24.2,53.8-53.8,53.8ZM392.4,158.2c-29.7,0-53.8-24.2-53.8-53.8s24.2-53.8,53.8-53.8,53.8,24.2,53.8,53.8-24.2,53.8-53.8,53.8Z"/></svg> Design idea by Pete Owen Design. Not the live Ideal Turf website.</span><a href="../index.html" style="color:#fff;font-weight:700">Back to the start</a></div>
+<div class="wrap">
+  <header class="top">
+    <a class="logo" href="#"><i aria-hidden="true"></i><span>Ideal Turf<small>Cheshire turf &amp; topsoil</small></span></a>
+    <nav aria-label="Main">
+      <a href="#turf">Turf</a><a href="#turf">Topsoil</a><a href="#laying">We'll lay it</a><a href="#trade">Trade</a><a href="#centres">Centres</a>
+    </nav>
+    <a class="call" href="tel:01606891627">01606 891 627</a>
+  </header>
+
+  <div class="hero">
+    <div>
+      <p class="mono" style="margin:0 0 18px;color:#E3F2D4">Grown in Comberbach, Cheshire. Family run since 1968</p>
+      <h1>Cut this <span class="hl">morning.</span> On your lawn tomorrow.</h1>
+      <p>We grow our own turf on 200 acres in the middle of Cheshire and lift it to order, so it reaches you within a day of leaving the field.</p>
+    </div>
+    <aside class="board" aria-label="Today at the farm (example)">
+      <h2><span>Today at the farm</span><span class="live">Cutting</span></h2>
+      <dl>
+        <dt>Lifting at</dt><dd>Comberbach</dd>
+        <dt>Ideal Lawn Turf</dt><dd>from £3.00 m²</dd>
+        <dt>Next delivery day</dt><dd>Thursday</dd>
+        <dt>Collection</dt><dd>By arrangement</dd>
+      </dl>
+      <p class="note">Example board. The real site would show the day's delivery dates from the order system.</p>
+    </aside>
+  </div>
+
+  <form class="quote" aria-labelledby="qh" onsubmit="event.preventDefault()">
+    <h2 id="qh">Price it for your postcode</h2>
+    <div><label for="pc">Your postcode area</label>
+      <select id="pc"><option>CW8 Northwich</option><option>CW9 Northwich</option><option>WA6 Frodsham</option><option>CH3 Chester</option><option>WA16 Knutsford</option><option>SK9 Wilmslow</option><option>Somewhere else</option></select></div>
+    <div><label for="pr">What you need</label>
+      <select id="pr"><option value="3">Ideal Lawn Turf</option><option value="4.99">Bowling Green Turf</option><option value="78">Grade 1 Topsoil, loose (tonnes)</option><option value="66">Grade 2 Topsoil, loose (tonnes)</option></select></div>
+    <div><label for="qt" id="qtl">Area in square metres</label>
+      <input id="qt" type="number" inputmode="decimal" min="1" value="40"></div>
+    <button class="btn" type="submit">See delivery dates</button>
+    <p class="total" aria-live="polite"><b id="tot">£120.00</b><span id="totl">40 m² of Ideal Lawn Turf, before delivery. Delivery is priced for your postcode at the next step.</span></p>
+  </form>
+
+  <section>
+    <p class="mono kicker">Why it's different</p>
+    <h2 class="big">Most turf sellers buy it in. We grow it.</h2>
+    <p class="lede">Every roll comes off our own fields, grown from seed and cut when you order. It has spent less time rolled up than turf that has been through a depot, which is what keeps it green while you lay it.</p>
+    <div class="facts">
+      <div class="fact"><b>1968</b><p>Family run ever since. Some of the landscapers who buy from us have done so for over thirty years.</p></div>
+      <div class="fact"><b>200 acres</b><p>Of seeded turf on our nursery in mid Cheshire, for gardens, housing estates, golf courses and bowling greens.</p></div>
+      <div class="fact"><b>24 hours</b><p>From being lifted to being delivered. Or collect it from Comberbach, Oakmere or Helsby, cut fresh for you.</p></div>
+    </div>
+  </section>
+
+  <section id="turf">
+        <h2 class="big">Prices on the page. No ringing round.</h2>
+    <div class="products">
+      <article class="prod">
+        <img class="swatch sw-turf" src="files/d-lifting.jpg" alt="Fresh turf being lifted and rolled in a striped field, with cut rolls lined up behind" loading="lazy">
+        <div class="in">
+          <h3>Turf</h3>
+          <table class="rows">
+            <tr><td>Ideal Lawn Turf<small>Hard-wearing seeded lawn turf for gardens</small></td><td>£3.00 m²</td></tr>
+            <tr><td>Bowling Green Turf<small>Fine turf for greens and the very best lawns</small></td><td>£4.99 m²</td></tr>
+          </table>
+          <a class="btn" href="#qh">Price your lawn</a>
+        </div>
+      </article>
+      <article class="prod">
+        <img class="swatch sw-soil" src="files/d-topsoil.jpg" alt="Close-up of dark, fine screened topsoil" loading="lazy">
+        <div class="in">
+          <h3>Topsoil</h3>
+          <table class="rows">
+            <tr><td>Grade 1, loose or bagged<small>Our finest screened topsoil, for lawns and beds</small></td><td>£78 / £90 t</td></tr>
+            <tr><td>Grade 2, loose or bagged<small>For levelling, filling and allotments</small></td><td>£66 / £78 t</td></tr>
+          </table>
+          <p class="mono" style="margin:0;color:var(--ash)">£5 off every tonne when you order 4 tonnes or more</p>
+          <a class="btn" href="#qh">Price your topsoil</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <div class="lay" id="laying">
+    <div>
+      <p class="mono" style="color:var(--leaf);margin:0 0 12px">Turf laying service</p>
+      <h2>Or we'll lay it for you. The price we quote is the price you pay.</h2>
+      <p>Our own trained staff, from a terraced back garden to a whole housing estate, golf course or bowling green. You pay when you're happy with the work.</p>
+      <a class="btn" href="#">Book a free site visit</a>
+    </div>
+    <ol>
+      <li><div><b>Free site visit</b><span>We look at the ground, the access and the levels.</span></div></li>
+      <li><div><b>A full written breakdown</b><span>Every job itemised, so you can see what you're paying for.</span></div></li>
+      <li><div><b>Prepared, laid, rolled</b><span>Cut from our fields that morning.</span></div></li>
+      <li><div><b>Pay on satisfaction</b><span>Our prices are never changed after we quote.</span></div></li>
+    </ol>
+  </div>
+
+  <section id="trade">
+        <h2 class="big">The trade has bought from us for decades.</h2>
+    <div class="words">
+      <blockquote class="lead"><p>"I have been using turf from Ideal Turf for nearly 5 years for all my landscape and garden projects. I am pleased to recommend them."</p><cite>Tim Fowler Garden Design<span>Award winner at Chelsea and RHS Tatton</span></cite></blockquote>
+      <div class="stack">
+        <blockquote><p>"I have been Landscape gardening for 45 years and have bought turf from Ideal Turf since they started up."</p><cite>A. J. Boumphrey<span>Cheshire</span></cite></blockquote>
+        <blockquote><p>"It is delivered on time and when I want it and is always a top quality product."</p><cite>B. Platt<span>Dreamscape</span></cite></blockquote>
+      </div>
+    </div>
+    <p style="margin-top:24px"><a class="btn" href="#">Open a trade account</a></p>
+  </section>
+
+  <section id="centres">
+        <h2 class="big">Three centres. One number.</h2>
+    <div class="centres">
+      <div class="centre"><h3>Comberbach</h3><p>Turf Centre, Cogshall Lane, Comberbach, near Northwich CW9 6BS</p><p class="mono">Our main farm</p></div>
+      <div class="centre"><h3>Oakmere</h3><p>Hogshead Lane, Oakmere, near Northwich CW8 2EU</p></div>
+      <div class="centre"><h3>Helsby</h3><p>Chester Road, Helsby, Frodsham WA6 0QJ</p></div>
+    </div>
+    <p style="margin-top:28px;font-size:22px">Call <a href="tel:01606891627"><b>01606 891 627</b></a> or email <a href="mailto:enquiries@cheshireturfandtopsoil.co.uk">enquiries@cheshireturfandtopsoil.co.uk</a></p>
+  </section>
+</div>
+
+<footer><div class="wrap"><span>Ideal Turf, formerly Ideal Gardens. Family run since 1968.</span><span>Concept design by Pete Owen Design. Not the live Ideal Turf website. The board and postcode list are examples, and the photographs are AI-made stand-ins for the farm.</span></div></footer>
+
+<script>
+const pr=document.getElementById('pr'),qt=document.getElementById('qt'),tot=document.getElementById('tot'),totl=document.getElementById('totl'),qtl=document.getElementById('qtl');
+function calc(){
+  const price=+pr.value, tonnes=price>10, n=Math.max(0,+qt.value||0);
+  qtl.textContent=tonnes?'Tonnes':'Area in square metres';
+  const sum=price*n - (tonnes&&n>=4?5*n:0);
+  tot.textContent='£'+sum.toFixed(2);
+  totl.textContent=n+(tonnes?' tonnes of ':' m² of ')+pr.options[pr.selectedIndex].text.replace(' (tonnes)','')+', before delivery.'+(tonnes&&n>=4?' Includes £5 a tonne off for 4 tonnes or more.':'')+' Delivery is priced for your postcode at the next step.';
+}
+pr.onchange=()=>{qt.value=+pr.value>10?4:40;calc()};qt.oninput=calc;calc();
+</script>
+</body>
+</html>
